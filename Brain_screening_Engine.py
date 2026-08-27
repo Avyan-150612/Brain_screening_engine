@@ -20,7 +20,7 @@ def image_screening():
     # Normalize image to 0.0 - 1.0 range
     single_channel = img_array / 255.0
 
-    # --- UPGRADED COMPUTER VISION PREPROCESSING ---
+    # --- COMPUTER VISION PREPROCESSING ---
     # Isolate brain tissue by removing pure black backgrounds and blinding white skulls
     tissue_mask = (single_channel > 0.15) & (single_channel < 0.80)
     brain_pixels = single_channel[tissue_mask]
